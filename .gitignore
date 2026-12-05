@@ -1,0 +1,20 @@
+.lake/
+build/
+.tools/
+__pycache__/
+*.olean
+*.ilean
+.DS_Store
+
+# Not published
+.scratch/
+private-review/
+reference/
+informal-inquiries/
+records/
+sequel/
+AGENTS.md
+CLAUDE.md
+STATUS.md
+TARGETS.md
+HANDOFF.md

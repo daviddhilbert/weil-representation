@@ -1,0 +1,19 @@
+name = "weil_rep"
+version = "0.1.0"
+description = "Formalization of the Weil representation in algebraically closed valued fields (Section 6 of Yimu Yin's Fourier transform of the additive group)"
+defaultTargets = ["WeilRep"]
+
+# Sections 2-5 of the paper (the integral, integrable functions, the Fourier transform, the
+# Schwartz-Bruhat space and distributions) are formalized in Fourier-ACVF, which brings in the
+# pins of integration-in-ACVF and its other dependencies. Revision 82de858 is the head of its main
+# branch on 30 November 2026 (Sections 2-4). Change the pin only as a deliberate, documented change.
+[[require]]
+name = "fourier_acvf"
+git = "https://github.com/daviddhilbert/Fourier-ACVF.git"
+rev = "82de85821632b38d3e31684df84e05b3e9081739"
+
+# Section 6 of the paper: the Weil representation.
+[[lean_lib]]
+name = "WeilRep"
+roots = ["WeilRep"]
+globs = ["WeilRep.*"]
